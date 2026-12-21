@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Alsoud — AI Developer, Nova AI</title>
+<meta name="description" content="Hamza Alsoud builds apps, platforms, websites, automations, games and video end-to-end with Claude and AI agents. Founder of Nova AI, Amman.">
+<meta property="og:title" content="Hamza Alsoud — AI Builder & Consultant">
+<meta property="og:description" content="Apps, platforms, automations, games and video, shipped end-to-end with Claude and AI agents.">
+<meta property="og:image" content="assets/shots/novajo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071230;--navy2:#0c1b45;--line:rgba(214,178,101,.22);--gold:#D6B265;--ivory:#F3EEE2;--mute:#a9b1c9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--ivory);font:400 17px/1.65 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.mono{white-space:nowrap;font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:"Instrument Serif",serif;font-weight:400;line-height:1.05;letter-spacing:-.01em}
+nav{position:sticky;top:0;z-index:9;background:rgba(7,18,48,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav b{font:400 22px "Instrument Serif",serif}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px;color:var(--mute)}
+nav a{text-decoration:none}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 22px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:.2s}
+.btn.solid{background:var(--gold);color:var(--navy)}
+.btn:hover{transform:translateY(-2px)}
+header{padding:96px 0 72px;background:radial-gradient(900px 480px at 85% -10%,rgba(214,178,101,.16),transparent 60%)}
+header h1{font-size:clamp(46px,7.4vw,96px);margin:22px 0 26px;max-width:15ch}
+header h1 i{color:var(--gold)}
+header p.lead{max-width:62ch;font-size:19px;color:#dcd8cf}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:72px}
+.stats div{padding:28px 20px 26px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats strong{display:block;font:400 54px/1 "Instrument Serif",serif;color:var(--gold)}
+.stats span{font-size:14px;color:var(--mute)}
+section{padding:88px 0;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:baseline;margin-bottom:40px}
+.head h2{font-size:clamp(36px,4.6vw,58px)}
+.head p{grid-column:2;max-width:64ch;color:#d5d1c8;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--navy2);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .shot{aspect-ratio:16/10;overflow:hidden;background:#050c22;border-bottom:1px solid var(--line)}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.card:hover .shot img{transform:scale(1.04)}
+.card .phones{display:flex;gap:10px;justify-content:center;padding:18px 18px 0;background:#050c22;border-bottom:1px solid var(--line);height:260px;overflow:hidden}
+.card .phones img{width:31%;border-radius:12px 12px 0 0;object-fit:cover;object-position:top}
+.body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body h3{font-size:28px}
+.body p{font-size:15.5px;color:#d0cdc5}
+.tag{font:500 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.state{font:500 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.links{margin-top:auto;padding-top:8px;display:flex;gap:16px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.links a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--line)}
+.links a:hover{border-color:var(--gold)}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px}
+.story div{padding:24px;border-left:1px solid var(--line);background:var(--navy2)}
+.story div:first-child{border-left:0}
+.story h4{font:500 11px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.story p{font-size:15.5px;color:#d5d1c8}
+ul.list{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+ul.list li{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:#d5d1c8}
+ul.list b{font:400 24px/1.15 "Instrument Serif",serif;color:var(--ivory)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font:500 12px "JetBrains Mono",monospace;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:#dcd8cf}
+footer{padding:96px 0 70px;text-align:center}
+footer h2{font-size:clamp(44px,6.4vw,84px);margin:18px auto 22px;max-width:16ch}
+footer p{color:#d5d1c8;max-width:56ch;margin:0 auto}
+footer .cta{justify-content:center}
+footer small{display:block;margin-top:56px;color:var(--mute);font-size:13px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:12px}.gal img{border-radius:14px;border:1px solid var(--line);width:100%}.cap{font-size:13.5px;color:var(--mute);margin-bottom:22px}.wide{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px}
+@media(max-width:860px){
+.mono{white-space:normal;line-height:1.5}
+ .gal{grid-template-columns:repeat(3,1fr)}
+ nav ul{display:none}
+ .stats{grid-template-columns:1fr 1fr}.stats div{border-left:0;padding-left:0}
+ .grid,.grid.three,.story{grid-template-columns:1fr}
+ .story div{border-left:0;border-top:1px solid var(--line)}.story div:first-child{border-top:0}
+ .head{grid-template-columns:1fr;gap:10px}.head p{grid-column:1}
+ ul.list li{grid-template-columns:1fr;gap:6px}
+ header{padding:64px 0 48px}section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <b>Hamza Alsoud</b>
+ <ul>
+  <li><a href="#nova">Nova AI</a></li><li><a href="#apps">Apps</a></li><li><a href="#systems">Systems</a></li><li><a href="#web">Websites</a></li>
+  <li><a href="#agents">Automation</a></li><li><a href="#tools">Connectors</a></li><li><a href="#video">Video</a></li>
+  <li><a href="#games">Games</a></li><li><a href="#built">Proof</a></li><li><a href="#contact">Contact</a></li>
+ </ul>
+</div></nav>
+
+<header><div class="wrap">
+ <span class="mono">AI Developer · Founder &amp; Developer of Nova AI · Amman, Jordan</span>
+ <h1>I run Claude as a full <i>product team.</i></h1>
+ <p class="lead">Mobile apps, business platforms, websites, automations, games and video. I am the developer behind Nova AI and everything it ships. I take each product from idea to something live, working alone with Claude and a crew of AI agents. Everything below is real work, with links you can open.</p>
+ <div class="cta">
+  <a class="btn solid" href="mailto:hamozalsoud@gmail.com">hamozalsoud@gmail.com</a>
+  <a class="btn" href="https://wa.me/962790090242">WhatsApp +962 79 009 0242</a>
+  <a class="btn" href="https://www.instagram.com/nova_ai_jo/">Instagram</a>
+ </div>
+ <div class="stats">
+  <div><strong>102</strong><span>Git repositories built and maintained with Claude</span></div>
+  <div><strong>520+</strong><span>logged Claude Code working sessions</span></div>
+  <div><strong>2</strong><span>mobile apps live on the App Store</span></div>
+  <div><strong>24/7</strong><span>cloud agents working on a schedule, laptop closed</span></div>
+ </div>
+</div></header>
+
+<section id="nova"><div class="wrap">
+ <div class="head"><span class="mono">00 · Nova AI</span><h2>I built Nova AI, all of it</h2>
+ <p>Nova AI is my company in Amman. There is no team behind it. I am the developer of the company itself and of every product, site and system it delivers, with Claude doing the work of the people I would otherwise hire.</p></div>
+ <div class="grid">
+  <article class="card"><div class="shot"><img src="assets/shots/novajo.jpg" alt="Nova AI website"></div><div class="body"><span class="tag">Company website</span><h3>novajo.net</h3><p>The company site and its hosting, built and deployed by me. Services, contact and a work page that opens real client experiences.</p><div class="links"><a href="https://novajo.net/">novajo.net</a></div></div></article>
+  <article class="card"><div class="shot"><img src="assets/shots/work.jpg" alt="Nova AI work page"></div><div class="body"><span class="tag">Client work</span><h3>The work page</h3><p>Websites for bakeries, restaurants, jewellery, furniture, fashion and beauty. Each one is a working experience, not a screenshot.</p><div class="links"><a href="https://novajo.net/work/">Open the work page</a></div></div></article>
+ </div>
+ <ul class="list" style="margin-top:22px">
+  <li><b>Company operating system</b><span>One private repository runs the company: brand rules, service menu, proposals, contracts, playbooks and a reference library. Claude reads it before every task, so every output follows the same rules.</span></li>
+  <li><b>Brand identity</b><span>Logo, colours, type, social kit, business card and company profile decks in Arabic and English, all generated from source scripts.</span></li>
+  <li><b>Content and Instagram</b><span>Scripts, reels and guides for <a href="https://www.instagram.com/nova_ai_jo/" style="color:var(--gold)">@nova_ai_jo</a>, prepared by scheduled agents and approved by me before anything is published.</span></li>
+  <li><b>Client delivery</b><span>Lead pages, QR menus, in-store screen loops, booking and membership systems for businesses in Amman.</span></li>
+ </ul>
+</div></section>
+
+<section id="apps"><div class="wrap">
+ <div class="head"><span class="mono">01 · Apps</span><h2>Mobile apps in real hands</h2>
+ <p>I am the founder and product owner of Playmaker, a football and padel community in Amman. The apps are in the stores and people book games through them every week.</p></div>
+ <div class="grid">
+  <article class="card">
+   <div class="phones"><img src="assets/shots/pmapp-0.jpg" alt="PlayMaker app screen"><img src="assets/shots/pmapp-1.jpg" alt="PlayMaker app screen"><img src="assets/shots/pmapp-2.jpg" alt="PlayMaker app screen"></div>
+   <div class="body"><span class="tag">Flutter · Laravel 12 · MySQL</span><h3>PlayMaker — pickup football</h3>
+   <p>Players join open matches, pay, get rated by team-mates and collect a player card. I define the product and ship features with Claude through a pull request, an automated test gate and a tagged rollback point before each live deploy.</p>
+   <div class="links"><a href="https://apps.apple.com/us/app/playmaker/id6822767440">App Store</a><a href="https://playmakerjo.app">playmakerjo.app</a></div></div>
+  </article>
+  <article class="card">
+   <div class="phones"><img src="assets/shots/padelapp-0.jpg" alt="Play Maker Padel screen"><img src="assets/shots/padelapp-1.jpg" alt="Play Maker Padel screen"><img src="assets/shots/padelapp-2.jpg" alt="Play Maker Padel screen"></div>
+   <div class="body"><span class="tag">iOS · Android · Laravel</span><h3>Play Maker Padel</h3>
+   <p>Padel court booking and matches, live on both stores with its own website in Arabic and English. I own the product, the brand kit and the launch campaign.</p>
+   <div class="links"><a href="https://apps.apple.com/us/app/play-maker-padel/id6818539762">App Store</a><a href="https://play.google.com/store/apps/details?id=com.padel.hamza">Google Play</a><a href="https://playmakerpadel.com/en">Website</a></div></div>
+  </article>
+ </div>
+ <ul class="list" style="margin-top:22px">
+  <li><b>Playmaker Academy app</b><span>A new academy app for young players and their parents: habits tracked at home, training medals, peer votes. Written spec, design mockups, then Flutter and Laravel on the same clean architecture as the live app. <span class="state">In build</span></span></li>
+  <li><b>Athar</b><span>A good-deed app with a hand-reviewed library of deeds matched to the person who sees them. Three cloud agents (writer, editor, matcher) grow the library every hour. <span class="state">Google Play testing</span></span></li>
+ </ul>
+</div></section>
+
+<section id="systems"><div class="wrap">
+ <div class="head"><span class="mono">02 · Systems</span><h2>Platforms that run a business</h2>
+ <p>Dashboards, portals and internal tools. This is where clean code matters most, because the system keeps running long after the build.</p></div>
+ <div class="story">
+  <div><h4>The problem</h4><p>After every Playmaker match, four people had to pass work to each other: pick the star player, send the photos, design the story, post it. Tasks got lost in WhatsApp.</p></div>
+  <div><h4>What I built</h4><p>A crew-tasks module inside the live platform. Closing a match creates each person's task with a due time, proof of delivery, a return-with-reason path and an audit trail.</p></div>
+  <div><h4>How</h4><p>Claude read the existing domain layer first, extended it instead of building a second system, wrote the tests, and delivered it as a reviewed pull request behind the CI gate.</p></div>
+ </div>
+ <ul class="list">
+  <li><b>Playmaker platform</b><span>Staff dashboard, player pages and mobile API. Laravel 12 with a strict clean architecture enforced by architecture tests, Pest test suite, GitHub Actions gate. Monthly winners, discounts and match operations run on it. <span class="state">Live</span></span></li>
+  <li><b>Law-firm platform, Amman</b><span>Three spaces in one product: public office site, a client portal where a client follows their own case, and a legal library. Next.js 16, structured for search engines and AI answers. <span class="state">In progress</span></span></li>
+  <li><b>Founders community</b><span>A members directory for a Jordanian founders community I started: membership cards, vouches between members, tiers, referral links and a review system designed to resist abuse. <span class="state">Live</span></span></li>
+  <li><b>School management system</b><span>A smart-school system for a private school: students, classes and daily operations in one place. <span class="state">Client work</span></span></li>
+ </ul>
+</div></section>
+
+<section id="web"><div class="wrap">
+ <div class="head"><span class="mono">03 · Websites</span><h2>Websites that sell</h2>
+ <p>From a one-page lead form to 3D product experiences. Each one is built around what the business owner needs the visitor to do.</p></div>
+ <div class="grid three">
+  <article class="card"><div class="shot"><img src="assets/shots/novajo.jpg" alt="Nova AI website"></div><div class="body"><span class="tag">Company site</span><h3>Nova AI</h3><p>My own company site, with a work page of live client experiences.</p><div class="links"><a href="https://novajo.net/">novajo.net</a><a href="https://novajo.net/work/">Work</a></div></div></article>
+  <article class="card"><div class="shot"><img src="assets/shots/istanbul.jpg" alt="Istanbul Cake website"></div><div class="body"><span class="tag">Client · Bakery</span><h3>Istanbul Cake</h3><p>The shop's real studio photos, given depth and motion, plus a QR menu.</p><div class="links"><a href="https://istanbulcakes.com">istanbulcakes.com</a></div></div></article>
+  <article class="card"><div class="shot"><img src="assets/shots/padel.jpg" alt="Playmaker Padel website"></div><div class="body"><span class="tag">Product site · AR / EN</span><h3>Playmaker Padel</h3><p>Launch site for the padel app, served from the same backend as the app.</p><div class="links"><a href="https://playmakerpadel.com/en">playmakerpadel.com</a></div></div></article>
+  <article class="card"><div class="shot"><img src="assets/shots/umrah.jpg" alt="Umrah landing page"></div><div class="body"><span class="tag">Client · Lead page</span><h3>Umrah by instalments</h3><p>An ad landing page. Each lead lands in a Google Sheet that sorts itself by follow-up status.</p><div class="links"><a href="https://nova-ai-jo.github.io/umrah/">Open page</a></div></div></article>
+  <article class="card"><div class="shot"><img src="assets/shots/vitrine.jpg" alt="Vitrine fashion store"></div><div class="body"><span class="tag">Concept · Fashion</span><h3>Vitrine</h3><p>A clothing store experience built around ten pieces.</p><div class="links"><a href="https://novajo.net/vitrine/">Open demo</a></div></div></article>
+  <article class="card"><div class="shot"><img src="assets/shots/jewelry.jpg" alt="Jewellery demo"></div><div class="body"><span class="tag">Concept · Jewellery</span><h3>Dar Al-Sayegh</h3><p>A luxury jewellery experience. One of ten industry demos on the work page.</p><div class="links"><a href="https://novajo.net/experience/jewelry/">Open demo</a></div></div></article>
+ </div>
+</div></section>
+
+<section id="agents"><div class="wrap">
+ <div class="head"><span class="mono">04 · Automation</span><h2>Agents that work while I sleep</h2>
+ <p>My rule for anything automated: the AI suggests, a human approves, the system executes. Nothing goes out to the public without a yes.</p></div>
+ <div class="story">
+  <div><h4>The problem</h4><p>One person cannot research competitors, write scripts, edit reels and track new AI tools every day, and still run two businesses.</p></div>
+  <div><h4>What I built</h4><p>A scheduled crew of Claude agents in the cloud. It runs every hour, studies new posts and tools, prepares scripts and finished videos, and sends me one summary at 3 pm.</p></div>
+  <div><h4>How</h4><p>Each agent has a written role, rules and a lessons file in Git. My verdict on every output is written back, so the next run starts from what I rejected and why.</p></div>
+ </div>
+ <ul class="list">
+  <li><b>Three-agent pipeline</b><span>Writer, editor and matcher agents run at fixed minutes of every hour on one branch. Each checks the previous one's work before it is merged.</span></li>
+  <li><b>Idea lab</b><span>One scheduled session plays six roles in order: researcher, ideator, critic, designer, developer, analyst. It keeps a leaderboard and a ready build brief.</span></li>
+  <li><b>Lead capture to smart sheet</b><span>A form posts to a Google Apps Script. New leads land in a "call now" tab, and changing a status moves the row to its own tab with a live counter board.</span></li>
+  <li><b>Instagram operations</b><span>Claude audits the account through the API, finds which formats earn reach, plans the week and prepares each reel. Keyword replies deliver guides automatically in DMs.</span></li>
+ </ul>
+</div></section>
+
+<section id="tools"><div class="wrap">
+ <div class="head"><span class="mono">05 · Connectors</span><h2>Connecting Claude to real tools</h2>
+ <p>An AI that only chats is a toy. I connect Claude to the tools a company already uses through MCP connectors, then write skills so it works the same way every time.</p></div>
+ <ul class="list">
+  <li><b>MCP connectors</b><span>Claude wired to GitHub, Gmail, Google Drive, Sheets and Calendar, Notion, Supabase, Meta Ads, Instagram, Figma, Canva and a real browser. One request can read a sheet, change code, open a pull request and draft the email.</span></li>
+  <li><b>Custom skills</b><span>I write my own Claude skills: a deep audit that presses every button of a system and checks each answer against the source data, a content-writing skill in Jordanian Arabic, a company-operations skill and a delivery-report skill.</span></li>
+  <li><b>Desktop and 3D automation</b><span>Scripts that drive real Excel and PowerPoint, headless Blender renders from a real floor plan, and Playwright recordings of live pages. All of it started from one sentence to Claude.</span></li>
+  <li><b>Project memory</b><span>Every project keeps its rules, decisions and my feedback in files Claude reads first. Work continues next week from the same point without re-explaining.</span></li>
+ </ul>
+ <div class="chips"><span>Claude Code</span><span>Claude Agent SDK</span><span>MCP</span><span>Cloud routines</span><span>GitHub Actions</span><span>Laravel</span><span>Flutter</span><span>Next.js</span><span>Supabase</span><span>Unity</span><span>Remotion</span><span>Blender</span><span>Playwright</span><span>Google Apps Script</span><span>n8n</span></div>
+</div></section>
+
+<section id="video"><div class="wrap">
+ <div class="head"><span class="mono">06 · Video</span><h2>Video and motion, written in code</h2>
+ <p>I produce reels and ads with Remotion: React code that renders video. Real footage and real app screens come first, and motion goes on top.</p></div>
+ <ul class="list">
+  <li><b>Playmaker campaign</b><span>A six-video series built from real app screens, then sets of discount and app-install ads cut from real match footage. More than thirty finished ads from one codebase.</span></li>
+  <li><b>Talking-head edits</b><span>My own to-camera videos: local speech-to-text tuned for Jordanian dialect, synced captions, 3D cards and sound design, with HDR phone footage tone-mapped correctly.</span></li>
+  <li><b>"Website as an ad" reels</b><span>Reels that show a real site, a real menu or a real plan turned into 3D, published on Nova's Instagram with a keyword that delivers a free guide.</span></li>
+  <li><b>Free guides</b><span>Published resources that support the reels. <a href="https://nova-ai-jo.github.io/planner-2027/" style="color:var(--gold)">2027 planner</a> · <a href="https://nova-ai-jo.github.io/claude-ads/" style="color:var(--gold)">Let Claude prepare your ad campaign</a></span></li>
+ </ul>
+ <div class="cta"><a class="btn" href="https://www.instagram.com/nova_ai_jo/">Watch the reels on @nova_ai_jo</a></div>
+</div></section>
+
+<section id="games"><div class="wrap">
+ <div class="head"><span class="mono">07 · Games</span><h2>Games built with Unity and Claude</h2>
+ <p>I am not a game programmer by training. I wrote the design, Claude wrote the C#, and we tested build after build on a real phone.</p></div>
+ <div class="story">
+  <div><h4>The idea</h4><p>Give the Playmaker community games of its own: a padel game, a football career from the street to the World Cup, and a colour puzzle with team colours.</p></div>
+  <div><h4>What I built</h4><p>Three Unity projects. The puzzle core is plain C# that runs and is tested without Unity, so the rules were proven before any art was added.</p></div>
+  <div><h4>Where it stands</h4><p>Playmaker Color is in Google Play testing. Padel Royale and the career game are playable builds, not yet released.</p></div>
+ </div>
+ <div class="gal">
+  <img src="assets/shots/royale-main-menu.jpg" alt="Padel Royale main menu" loading="lazy"><img src="assets/shots/royale-lobby.jpg" alt="Padel Royale lobby" loading="lazy"><img src="assets/shots/royale-locker.jpg" alt="Padel Royale locker" loading="lazy"><img src="assets/shots/royale-shop.jpg" alt="Padel Royale shop" loading="lazy"><img src="assets/shots/royale-match.jpg" alt="Padel Royale match" loading="lazy"><img src="assets/shots/royale-victory-mvp.jpg" alt="Padel Royale victory screen" loading="lazy">
+ </div>
+ <p class="cap">Padel Royale: main menu, lobby, locker, shop, match and victory screens. Character and arena images are concept art for the art direction.</p>
+ <div class="wide"><img src="assets/shots/royale-arenas.jpg" alt="Padel Royale arenas" loading="lazy"></div>
+ <ul class="list">
+  <li><b>Playmaker Color</b><span>Pour team colours from cup to cup until every cup holds one team. Unity 6, Android. <span class="state">Google Play testing</span></span></li>
+  <li><b>Padel Royale</b><span>A luxury padel game: ranked doubles, a locker of rackets and outfits, a shop, a season pass and a leaderboard. 23 designed screens, 84 C# scripts and 14 Android test builds so far. <span class="state">Playable build</span></span></li>
+  <li><b>Playmaker: The Career</b><span>A football career game, rebuilt from scratch once the first version taught us what was wrong. <span class="state">Playable build</span></span></li>
+ </ul>
+</div></section>
+
+<section id="brand"><div class="wrap">
+ <div class="head"><span class="mono">08 · Brand</span><h2>Identity systems</h2>
+ <p>Logos, colours, type and templates generated from source scripts, so every asset can be rebuilt in one command when something changes.</p></div>
+ <ul class="list">
+  <li><b>Nova AI</b><span>Full company identity: mark, wordmark, tokens, social kit, business card, company profile decks in Arabic and English.</span></li>
+  <li><b>Playmaker Padel</b><span>Brand kit and a published designer guide used by the outside designers who work on the app.</span></li>
+  <li><b>Wheel Football Team</b><span>Club identity and a public ranking site driven by the team's own data file.</span></li>
+ </ul>
+</div></section>
+
+<section id="built"><div class="wrap">
+ <div class="head"><span class="mono">09 · Proof</span><h2>This page was built by an AI agent</h2>
+ <p>You do not have to take my word for the AI part. The page you are reading, and the email that brought you here, were produced in one working session with Claude. This is the method I would bring to your team.</p></div>
+ <div class="story">
+  <div><h4>Step 1 · Audit</h4><p>Claude read my 102 repositories, 520 session logs and project notes, then grouped the work into the eight fields on this page.</p></div>
+  <div><h4>Step 2 · Verify</h4><p>It opened every link, removed the ones that were down, and captured the screenshots from the live sites and the app stores.</p></div>
+  <div><h4>Step 3 · Research</h4><p>Research agents looked for companies hiring applied AI people and kept only contact addresses printed on the company's own pages.</p></div>
+ </div>
+ <ul class="list">
+  <li><b>Written for you</b><span>The note in my email about your company was written after an agent read your site and open roles. It is one idea for your business, not a mail-merge field.</span></li>
+  <li><b>Human in the loop</b><span>I reviewed the page, the list and every email before sending. The agent prepares, I decide. That is the rule in everything I ship.</span></li>
+ </ul>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+ <span class="mono">Contact</span>
+ <h2>Let's see what one person and Claude can do for your team.</h2>
+ <p>I am open to AI roles and consulting projects in the UAE, the wider Gulf and Jordan, on site or remote.</p>
+ <div class="cta">
+  <a class="btn solid" href="mailto:hamozalsoud@gmail.com">hamozalsoud@gmail.com</a>
+  <a class="btn" href="https://wa.me/962790090242">WhatsApp +962 79 009 0242</a>
+  <a class="btn" href="https://novajo.net/">novajo.net</a>
+ </div>
+ <small>Hamza Alsoud · Founder, Nova AI · Amman, Jordan</small>
+</div></footer>
+
+<script src="assistant/kb.js"></script>
+<script src="assistant/assistant.js"></script>
+</body>
+</html>
